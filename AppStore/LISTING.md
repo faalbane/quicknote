@@ -8,9 +8,9 @@
 | Price | Free |
 | Age rating | 4+, every answer is "None" |
 | Bundle ID | co.nextuptechnologies.quicknote |
-| Privacy policy URL | https://nextuptechnologies.co/mac-privacy#quicknote |
-| Support URL | https://github.com/faalbane/quicknote/issues |
-| Marketing URL | https://nextuptechnologies.co/mac#quicknote |
+| Privacy policy URL | https://nextuptechnologies.co/app-privacy#quicknote |
+| Support URL | https://nextuptechnologies.co/app-support#quicknote |
+| Marketing URL | leave empty: the page about the Mac apps shows prices |
 | Copyright | 2026 NextUp Technologies LLC |
 | App Privacy | Data Not Collected |
 | Encryption | None beyond what macOS provides (`ITSAppUsesNonExemptEncryption` is NO) |
