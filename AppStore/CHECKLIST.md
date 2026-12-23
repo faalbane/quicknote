@@ -18,7 +18,7 @@ Everything here is ready except what only the account holder can do. Allow about
    would move the note on this Mac into the sandbox.
 3. In the Organizer: Distribute App > App Store Connect > Upload.
 4. Paste the texts from `LISTING.md` and add the pictures from `screenshots`.
-5. App Privacy: **Data Not Collected**. Privacy policy: https://nextuptechnologies.co/mac-privacy#quicknote
+5. App Privacy: **Data Not Collected**. Privacy policy: https://nextuptechnologies.co/app-privacy#quicknote
 6. Age rating: answer None everywhere. Price: Free. Encryption is already answered in Info.plist.
 7. Paste the review notes from `LISTING.md`, choose the build, and press Submit for Review.
 8. Once it is in the store, add to the README: "Quit the downloaded QuickNote before you open the App Store version for
@@ -28,7 +28,7 @@ Everything here is ready except what only the account holder can do. Allow about
 
 The project compiles the same source with `APPSTORE`. That
 - runs the app in the App Sandbox with no extra rights at all;
-- hides "Check for updates" and the tip jar, because the store handles both (guidelines 2.4.5 and 3.1.1);
+- hides "Check for updates", the tip jar and the links to our website's shop (guidelines 2.4.5 and 3.1.1);
 - moves the note of the downloaded version into the sandbox at the first start (`container-migration.plist`). If that
   version is still running, it asks to quit it first, because it would go on writing in the old place;
 - leaves the path of the note out of Settings, because it is inside the sandbox now. "Show in Finder" opens it.
@@ -43,6 +43,3 @@ The project compiles the same source with `APPSTORE`. That
 ## Watch for in review
 
 - The store has other apps with similar names. If Apple objects to **NextUp QuickNote**, change only the store name.
-- "More apps by NextUp Technologies" opens a web page that sells licenses for other apps. This app has nothing to
-  unlock, so guideline 3.1.1 should not apply. If a reviewer disagrees, hide the link with
-  `#if !APPSTORE` in its three places: the menu and About (`Menus.swift`) and Settings (`NextUpViews.swift`).
