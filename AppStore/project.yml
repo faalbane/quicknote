@@ -1,0 +1,29 @@
+# After a change: xcodegen --spec AppStore/project.yml
+name: QuickNote
+options:
+  deploymentTarget:
+    macOS: "13.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: co.nextuptechnologies.quicknote
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: KG995F45CM
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_ENTITLEMENTS: QuickNote.entitlements
+    ENABLE_HARDENED_RUNTIME: YES
+    GENERATE_INFOPLIST_FILE: NO
+    INFOPLIST_FILE: Info.plist
+    SWIFT_VERSION: "6.0"
+    SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) APPSTORE
+targets:
+  QuickNote:
+    type: application
+    platform: macOS
+    scheme: {}
+    sources:
+      - path: ../Sources/QuickNote
+      - path: ../Resources
+        buildPhase: resources
+      - path: container-migration.plist
+        buildPhase: resources
